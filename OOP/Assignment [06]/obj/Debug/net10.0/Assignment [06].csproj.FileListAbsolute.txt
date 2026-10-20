@@ -1,0 +1,16 @@
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\obj\Debug\net10.0\Assignment [06].GeneratedMSBuildEditorConfig.editorconfig
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\obj\Debug\net10.0\Assignment [06].AssemblyInfoInputs.cache
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\obj\Debug\net10.0\Assignment [06].AssemblyInfo.cs
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\obj\Debug\net10.0\Assignment [06].csproj.CoreCompileInputs.cache
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\obj\Debug\net10.0\Assignment [06].sourcelink.json
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\bin\Debug\net10.0\Assignment [06].exe
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\bin\Debug\net10.0\Assignment [06].deps.json
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\bin\Debug\net10.0\Assignment [06].runtimeconfig.json
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\bin\Debug\net10.0\Assignment [06].dll
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\bin\Debug\net10.0\Assignment [06].pdb
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\obj\Debug\net10.0\Assignment [06].dll
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\obj\Debug\net10.0\refint\Assignment [06].dll
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\obj\Debug\net10.0\Assignment [06].pdb
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\obj\Debug\net10.0\Assignment [06].genruntimeconfig.cache
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\obj\Debug\net10.0\ref\Assignment [06].dll
+F:\eJPT\backend_Assignment\OOP\Assignment [06]\obj\Debug\net10.0\Assignme.FA0FBAB9.Up2Date
